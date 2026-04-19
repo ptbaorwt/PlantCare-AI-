@@ -1,0 +1,23 @@
+# Ignore model & data
+models/
+data/
+
+# File nặng
+*.pkl
+*.npy
+*.pth
+
+# Python
+__pycache__/
+*.pyc
+
+# Notebook
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
